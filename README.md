@@ -6,7 +6,6 @@ Software engineer focused on systems architecture, full-stack web engineering, a
 
 - [`headironlabs/repo-kit`](https://github.com/headironlabs/repo-kit) — Deterministic engineering guardrails and review-admission engine (`TypeScript`).
 - [`headironc/open-wechat`](https://github.com/headironc/open-wechat) — Rust SDK for the WeChat Mini Program Open API (`Rust`).
-- [`headironc/designs`](https://github.com/headironc/designs) — Cross-repository architecture designs and engineering decisions (`TypeScript`).
 
 ## Tech Stack
 
