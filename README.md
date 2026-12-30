@@ -1,30 +1,36 @@
-# Hi there, I'm Archer Leung! 👋
+# Archer Leung
 
-Welcome to my GitHub profile! I'm a passionate developer with interests in web development and open-source contributions. Here's a little about me:
+Software engineer focused on systems architecture, full-stack web engineering, and deterministic developer tooling. Most of my work is written in **Rust** and **TypeScript**.
 
-## 🚀 About Me
+## Selected Work
 
-- 🔭 I’m currently working on some exciting web development projects
-- 🌱 I’m currently learning advanced JavaScript and Rust
-- 👯 I’m looking to collaborate on open-source projects related to web development
-- 📫 How to reach me: [Email](mailto:dempsterleung@gmail.com)
-- ⚡ Fun fact: I love hiking and exploring new places
+- [`headironlabs/repo-kit`](https://github.com/headironlabs/repo-kit) — Deterministic engineering guardrails and review-admission engine (`TypeScript`).
+- [`headironc/open-wechat`](https://github.com/headironc/open-wechat) — Rust SDK for the WeChat Mini Program Open API (`Rust`).
+- [`headironc/designs`](https://github.com/headironc/designs) — Cross-repository architecture designs and engineering decisions (`TypeScript`).
 
-## 🛠️ Languages and Tools
+## Tech Stack
 
-- **Languages:** Rust, JavaScript, HTML, CSS, SQL
-- **Frameworks:** React, Node.js, Next.js, Axum
-- **Tools:** Git, Docker, VS Code
-- **Databases:** PostgreSQL, MongoDB
+- **Languages:** TypeScript, Rust, JavaScript, SQL
+- **Backend & Systems:** Axum, Tokio, Node.js, PostgreSQL
+- **Web:** React, Next.js, HTML, CSS
+- **Tooling & Infrastructure:** Git, GitHub Actions, Docker
 
-## 📈 GitHub Stats
+## Activity
 
-![headironc's Stats](https://github-readme-stats-ten-iota-59.vercel.app/api?username=headironc&show_icons=true&hide_border=false&count_private=true)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="Archer Leung's GitHub stats" src="./assets/stats-light.svg" height="165" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+    <img alt="Archer Leung's top languages" src="./assets/top-langs-light.svg" height="165" />
+  </picture>
+</p>
 
-![headironc's Top Languages](https://github-readme-stats-ten-iota-59.vercel.app/api/top-langs/?username=headironc&show_icons=true&hide_border=false&layout=compact)
+## Contact
 
-## 🔗 Connect with Me
-
-- [Twitter](https://twitter.com/ArcherLeung)
-
-Thank you for visiting my profile! Feel free to check out my repositories and get in touch if you'd like to collaborate on a project.
+[Email](mailto:dempsterleung@gmail.com) · [X](https://x.com/ArcherLeung) · [GitHub Organization](https://github.com/headironlabs)

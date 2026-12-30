@@ -1,0 +1,45 @@
+name: Update GitHub Stats Cards
+
+on:
+  schedule:
+    - cron: "23 18 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  refresh-stats:
+    name: Refresh GitHub Stats Cards
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Fetch and validate static SVG cards
+        run: bash scripts/update-stats.sh
+      - name: Commit and push updated cards
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- assets/)" ]]; then
+            echo "No stat changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/*.svg
+          git diff --cached --check
+          git commit -m "chore(stats): refresh GitHub stats cards"
+          git push origin HEAD:main
