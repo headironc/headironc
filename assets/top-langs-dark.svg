@@ -1,6 +1,6 @@
 <svg width="300" height="165" viewBox="0 0 300 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">headironc's Most Used Languages</title>
-  <desc id="descId">TypeScript 70.93%, Python 23.27%, Shell 2.89%, Rust 1.93%, JavaScript 0.90%, Vim Snippet 0.08%</desc>
+  <desc id="descId">TypeScript 71.23%, Python 23.04%, Shell 2.86%, Rust 1.91%, JavaScript 0.90%, Vim Snippet 0.08%</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
     .lang-name { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c3d1d9; }
@@ -12,17 +12,17 @@
   <g data-testid="main-card-body" transform="translate(0, 55)">
     <svg data-testid="lang-items" x="25">
       <mask id="rect-mask"><rect x="0" y="0" width="250" height="8" fill="white" rx="5" /></mask>
-    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0.00" y="0" width="177.33" height="8" fill="#3178c6" />
-    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="177.33" y="0" width="58.18" height="8" fill="#3572A5" />
-    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="235.51" y="0" width="7.22" height="8" fill="#89e051" />
-    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="242.73" y="0" width="4.81" height="8" fill="#dea584" />
-    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="247.54" y="0" width="2.26" height="8" fill="#f1e05a" />
+    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0.00" y="0" width="178.07" height="8" fill="#3178c6" />
+    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="178.07" y="0" width="57.59" height="8" fill="#3572A5" />
+    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="235.66" y="0" width="7.14" height="8" fill="#89e051" />
+    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="242.80" y="0" width="4.76" height="8" fill="#dea584" />
+    <rect mask="url(#rect-mask)" data-testid="lang-progress" x="247.56" y="0" width="2.24" height="8" fill="#f1e05a" />
     <rect mask="url(#rect-mask)" data-testid="lang-progress" x="249.80" y="0" width="0.20" height="8" fill="#199f4b" />
       <g transform="translate(0, 25)">
-    <g transform="translate(0, 0)"><circle cx="5" cy="6" r="5" fill="#3178c6" /><text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 70.93%</text></g>
-    <g transform="translate(0, 25)"><circle cx="5" cy="6" r="5" fill="#3572A5" /><text data-testid="lang-name" x="15" y="10" class="lang-name">Python 23.27%</text></g>
-    <g transform="translate(0, 50)"><circle cx="5" cy="6" r="5" fill="#89e051" /><text data-testid="lang-name" x="15" y="10" class="lang-name">Shell 2.89%</text></g>
-    <g transform="translate(150, 0)"><circle cx="5" cy="6" r="5" fill="#dea584" /><text data-testid="lang-name" x="15" y="10" class="lang-name">Rust 1.93%</text></g>
+    <g transform="translate(0, 0)"><circle cx="5" cy="6" r="5" fill="#3178c6" /><text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 71.23%</text></g>
+    <g transform="translate(0, 25)"><circle cx="5" cy="6" r="5" fill="#3572A5" /><text data-testid="lang-name" x="15" y="10" class="lang-name">Python 23.04%</text></g>
+    <g transform="translate(0, 50)"><circle cx="5" cy="6" r="5" fill="#89e051" /><text data-testid="lang-name" x="15" y="10" class="lang-name">Shell 2.86%</text></g>
+    <g transform="translate(150, 0)"><circle cx="5" cy="6" r="5" fill="#dea584" /><text data-testid="lang-name" x="15" y="10" class="lang-name">Rust 1.91%</text></g>
     <g transform="translate(150, 25)"><circle cx="5" cy="6" r="5" fill="#f1e05a" /><text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 0.90%</text></g>
     <g transform="translate(150, 50)"><circle cx="5" cy="6" r="5" fill="#199f4b" /><text data-testid="lang-name" x="15" y="10" class="lang-name">Vim Snippet 0.08%</text></g>
       </g>
